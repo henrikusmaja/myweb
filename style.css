@@ -1,3 +1,16 @@
+/*--------------------------------- COLOURS ---------------------------------*/
+:root {
+    --window: #1a1a1a;
+    --panel: #242626;
+    --line: rgb(92, 86, 86);
+    --text: #afb0b0;
+    --text-dim: #858888;
+    --title: #dddddd;
+    --my-bubble: #154d38;
+    --active-pill: #113528;
+}
+
+/*--------------------------------- BASICS ---------------------------------*/
 * {
     margin: 0;
     padding: 0;
@@ -5,16 +18,14 @@
 }
 
 body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size: cover;
+
     background-image: url(Images/macBackground.jpg);
-    background-repeat: unset;
     background-position: center;
-    /*
-    So the reason i put the repeat unset is because when i drag the web too far too the left or up, there will be no 
-    white background thing, and i think it will repeat if we set the background near the edge. And because I do not want the 
-    background repeated, i put the position in the center, because it is gonna be too far away for the user to drag the web
-    too far too the left or up or down or right, because the edge is far away, so there's no way we're gonna reach the white
-    edge things xD
-    */
 
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
@@ -22,24 +33,18 @@ body {
 p {
     font-size: 13px;
     margin-left: 10px;
-    color: #afb0b0;
+    color: var(--text);
 }
 
 h3 {
     font-size: 15px;
-    color: #afb0b0;
-    /* margin-left: 10px; */
+    color: var(--text);
 }
 
 div {
     display: flex;
     justify-content: center;
-    /*flexbox*/
     align-items: center;
-    /*flexbox*/
-    /*flexbox only works in parent container, cant work in child*/
-    height: 100vh;
-    /* border: 1px; */
 }
 
 img {
@@ -49,773 +54,377 @@ img {
     object-fit: cover;
 }
 
-.box {
-    display: flex;
-    flex-direction: row;
-    height: 700px;
-    width: 1000px;
-    background-color: #1a1a1a;
-    border-radius: 10px;
-    align-items: flex-start;
-}
-
-.messageArea {
-    display: flex;
-    width: 93%;
-    height: inherit;
-    /* border-radius: inherit; */
-    border-bottom-left-radius: 0%;
-    border-top-left-radius: 0%;
-    border-bottom-right-radius: inherit;
-    border-top-right-radius: inherit;
-    background-color: inherit;
-    align-items: inherit;
-}
-
-/* .chats {
-    width: 70%;
-    height: inherit;
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0px;
-    border-bottom-width: 0.5px;
-
-    border-bottom-right-radius: inherit;
-    border-top-right-radius: inherit;
-} */
-
-/*--------------------------------- SIDEBAR SECTION ---------------------------------*/
-
-.sidebar {
-    display: flex;
-    width: 7%;
-    height: inherit;
-    /* border-radius: inherit; */
-    border-bottom-left-radius: inherit;
-    border-top-left-radius: inherit;
-    border-bottom-right-radius: 0%;
-    border-top-right-radius: 0%;
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0.5px;
-
-    background-color: #242626;
-
-    overflow-wrap: break-word;
-    overflow: auto;
-    /* padding: 10px;   */
-
-    align-items: flex-start;
-    flex-direction: column;
-}
-
-.colouredButtons {
-    width: 100%;
-    height: 3.5%;
-    align-items: center;
-    flex-direction: row;
-
-    /* background-color: #1a1a1a;
-    border-radius: inherit; */
-}
-
-.redButton {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background-color: #fe5f57;
-    align-items: flex-start;
-    margin: 6px;
-}
-
-.yellowButton {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background-color: #febc2e;
-    margin: 6px;
-    /* margin-right: auto; */
-}
-
-.greenButton {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background-color: #28c840;
-    margin: 6px;
-    /* margin-right: auto; */
-}
-
-.otherButtons {
-    display: flex;
-    width: 100%;
-    height: 97.5%;
-    align-items: inherit;
-    flex-direction: inherit;
-    /* background-color: red; */
-    border-radius: inherit;
-}
-
-.otherButtonsPartOne {
-    display: flex;
-    width: inherit;
-    height: 25%;
-    /* background-color: red; */
-    flex-direction: column;
-    /* border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0.5px; */
-}
-
-.otherButtonsPartTwo {
-    display: flex;
-    width: inherit;
-    height: 16.5%;
-    /* background-color: blue; */
-    flex-direction: column;
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0px;
-    border-top-width: 0.5px;
-    border-left-width: 0px;
-    border-bottom-width: 0.5px;
-
-    border-image: linear-gradient(to right,
-            transparent 15%,
-            rgb(92, 86, 86) 15%,
-            rgb(92, 86, 86) 85%,
-            transparent 85%) 100% 1;
-}
-
-.otherButtonsPartThree {
-    display: flex;
-    width: inherit;
-    height: 42%;
-    /* background-color: green; */
-    flex-direction: column;
-}
-
-.otherButtonsPartFour {
-    display: flex;
-    width: inherit;
-    height: 16.5%;
-    /* background-color: purple; */
-    flex-direction: column;
-}
-
-.messageIcon {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: #afb0b0;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-}
-
-.phoneIcon {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: #afb0b0;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-}
-
-.atIcon {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: #afb0b0;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-}
-
-/* .otherButtonsPartTwo {
-    display: flex;
-    width: inherit;
-    height: 25%;
-    background-color: blue;
-    flex-direction: column;
-} */
-
-.archievedIcon {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: #afb0b0;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-}
-
-.starIcon {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: #afb0b0;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-}
-
-/* .otherButtonsPartFour {
-    display: flex;
-    width: inherit;
-    height: 16.5%;
-    background-color: purple;
-    flex-direction: column;
-} */
-
-.settingsIcon {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: #afb0b0;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-}
-
-.galleryIcon {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: #afb0b0;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-}
-
-/*--------------------------------- CONTACT SECTION ---------------------------------*/
-.contact {
-    display: flex;
-    flex-direction: column;
-    width: 30%;
-    height: inherit;
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0px;
-    border-bottom-width: 0.5px;
-}
-
-.contactPartOne {
-    display: flex;
-    width: 100%;
-    height: 6%;
-    /* background-color: brown; */
-}
-
-.contactPartOneSectionOne {
-    display: flex;
-    width: 50%;
-    height: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    /* background-color: blue; */
-}
-
-.contactPartOneSectionTwo {
-    display: flex;
-    width: 50%;
-    height: 100%;
-    flex-direction: column;
-    align-items: flex-end;
-    /* background-color: red; */
-}
-
-.chatsIcon {
-    font-size: 15px;
-    align-items: flex-start;
-    margin: 12px;
-    color: #dddd;
+.hidden {
+    display: none;
 }
 
 .noSelect {
-    -webkit-user-select: none;
-    -ms-user-select: none;
     user-select: none;
 }
 
+/*--------------------------------- ICONS ---------------------------------*/
+
+.messageIcon,
+.phoneIcon,
+.atIcon,
+.archievedIcon,
+.starIcon,
+.galleryIcon,
+.settingsIcon,
 .restartIcon {
     width: 24px;
     height: 24px;
     fill: none;
-    stroke: #afb0b0;
-    stroke-width: 1.5;
+    stroke: var(--text);
+    stroke-width: 2;
     stroke-linecap: round;
     stroke-linejoin: round;
     margin: 12px;
-    flex-shrink: 0; /* so this element is not gonna get squished */
-    margin: 12px;
+    flex-shrink: 0;
 }
 
-.contactPartTwo {
-    display: flex;
-    width: 95%;
-    height: 4%;
-    /* background-color: pink; */
-    flex-direction: row;
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0.5px;
-
-    border-radius: 5px;
-    margin: 4px;
-}
-.searchIconPart {
-    display: flex;
-    width: 10%;
-    height: 100%;
-    flex-direction: column;
-    align-items: center;
-    /* background-color: aqua; */
+.restartIcon {
+    stroke-width: 1.5;
 }
 
-.searchIcon {
-    width: 15px;
-    height: 15px;
+.searchIcon,
+.videoCallIcon,
+.chatPartOneCall .phoneIcon,
+.addIcon,
+.smileIcon,
+.microphoneIcon {
+    width: 20px;
+    height: 20px;
     fill: none;
-    stroke: #858888;
+    stroke: var(--text-dim);
     stroke-width: 1;
     stroke-linecap: round;
     stroke-linejoin: round;
     margin: 12px;
-    flex-shrink: 0; /* so this element is not gonna get squished */
+    flex-shrink: 0;
 }
 
-.searchTypePart {
-    display: flex;
-    width: 90%;
-    height: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    /* background-color: lawngreen; */
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0px;
-    border-top-width: 0px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0px;
-
-    border-image: linear-gradient(to bottom,
-            transparent 15%,
-            rgb(92, 86, 86) 15%,
-            rgb(92, 86, 86) 85%,
-            transparent 85%) 1;
-
-}
-
-.contactPartThree {
-    display: flex;
-    width: 100%;
-    height: 5%;
-    /* color: #858888; */
-    /* background-color: yellow; */
-}
-
-.allIconPart {
-    display: flex;
-    width: 20%;
-    height: 100%;
-    flex-direction: column;
-    align-items: center;
-    background-color: #113528;
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0.5px;
-
-    border-radius: 100px;
-    margin: 3px;
-}
-
-.unreadIconPart {
-    display: flex;
-    width: 30%;
-    height: 100%;
-    flex-direction: column;
-    align-items: center;
-    background-color: #242626;
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0.5px;
-
-    border-radius: 100px;
-    margin: 3px;
-}
-
-.favIconPart {
-    display: flex;
-    width: 40%;
-    height: 100%;
-    flex-direction: column;
-    align-items: center;
-    background-color: #242626;
-    
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0.5px;
-
-    border-radius: 100px;
-    margin: 3px;
-}
-
-.contactPartFour {
-    display: flex;
-    width: 100%;
-    height: 85%;
-    /* background-color: green; */
-
-    /* margin-top: 5px; */
-    flex-direction: column;
-    overflow-y: scroll;
-}
-
-.whadupContact {
-    display: flex;
-    width: 100%;
-    height: 10%;
-    /* background-color: #fff; */
-
-    /* border: #fe5f57;
-    border-style: solid; */
-    flex-direction: row;
-    margin-top: 7px;
-}
-
-.picPart {
-    display: flex;
-    width: 20%;
-    height: 100%;
-    flex-direction: row;
-    align-items: center;
-
-    /* background-color: #fe5f57; */
-}
-
-.whadupContact h3 {
-    margin-left: 10px;
-}
-
-.whadupContact p {
-    margin-left: 10px ;
-}
-
-.picContactMessageTimePart {
-    width: 80%;
-    height: 100%;
-    flex-direction: column;
-    align-items: center;
-}
-
-.contactAndLastTimePart {
-    display: flex;
-    width: 100%;
-    height: 35%;
-    flex-direction: row;
-    /* align-items: center; */
-    /* background-color: yellow; */
-}
-
-.emptyConstactMessageTimePart {
-    height: 15%;
-    width: 100%;
-    /* background-color: grey; */
-}
-
-.contactName {
-    display: flex;
-    width: 70%;
-    height: 100%;
-    /* background-color: red; */
-    flex-direction: column;
-    align-items: flex-start;
-    margin-bottom: 0px;
-}
-
-.timeSent {
-    width: 30%;
-    height: 100%;
-    /* background-color: violet; */
-    flex-direction: column;
-    align-items: flex-end;
-}
-
-.lastMessagePart {
-    display: flex;
-    width: 100%;
-    height: 35%;
-    /* background-color: green; */
-    flex-direction: row;
-    align-items: center;
-}
-
-.lastMessage {
-    display: flex;
-    width: inherit;
-    height: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-
-    white-space: nowrap;
-    overflow: hidden;
-    padding-left: 10px;
-    padding-right: 15%;
-
-    /* background-color: antiquewhite; */
-}
-
-.lastMessage p {
-    width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    margin: 0;
-}
-
-.chats {
-    display: flex;
-    width: 70%;
-    height: inherit;
-    flex-direction: column;
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0px;
-    border-bottom-width: 0.5px;
-
-    border-bottom-right-radius: inherit;
-    border-top-right-radius: inherit;
-}
-
-.chatPartOne {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    height: 7%;
-    background-color: #242626;
-}
-
-.chatPartOneContact {
-    display: flex;
-    flex-direction: inherit;
-    width: 50%;
-    height: 100%;
-    /* background-color: purple; */
-    align-items: flex-start;
-}
-
-.chatContactName {
-    display: flex;
-    width: 80%;
-    height: 100%;
-    /* background-color: red; */
-    flex-direction: column;
-    align-items: flex-start;
-    margin-bottom: 0px;
-}
-
-.chatPartOneCall {
-    display: flex;
-    flex-direction: inherit;
-    justify-content: flex-end;
-    align-items: center;
-    width: 50%;
-    height: 100%;
-    /* background-color: red; */
-    /* padding-left: 150px; */
-}
-
-.chatPartOneContact img {
-    width: 35px;
-    height: 35px;
-    border-radius: 50%;
-    object-fit: cover;
+.contactPartTwo .searchIcon {
+    width: 15px;
+    height: 15px;
 }
 
 .videoCallIcon {
     width: 22px;
     height: 22px;
-    fill: none;
-    stroke: #858888;
-    stroke-width: 1;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-    flex-shrink: 0;
 }
 
 .chatPartOneCall .phoneIcon {
     width: 17px;
     height: 17px;
-    fill: none;
-    stroke: #858888;
-    stroke-width: 1;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-    flex-shrink: 0;
 }
 
-.chatPartOneCall .searchIcon {
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: #858888;
-    stroke-width: 1;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-    flex-shrink: 0;
-}
-
-.chatPartTwo {
-    display: flex;
+/*--------------------------------- WINDOW ---------------------------------*/
+.box {
+    position: fixed;
+    width: 1000px;
+    height: 700px;
+    background-color: var(--window);
+    border-radius: 10px;
     align-items: flex-start;
+}
+
+/* .dragabble {
+
+} */
+
+.messageArea {
+    width: 93%;
+    height: 100%;
+    border-radius: 0 10px 10px 0;
+    align-items: flex-start;
+}
+
+/*--------------------------------- SIDEBAR SECTION ---------------------------------*/
+.sidebar {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 7%;
+    height: 100%;
+    background-color: var(--panel);
+    border: 0.5px solid var(--line);
+    border-radius: 10px 0 0 10px;
+    overflow: auto;
+}
+
+.colouredButtons {
+    width: 100%;
+    height: 3.5%;
+}
+
+.redButton,
+.yellowButton,
+.greenButton {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 6px;
+}
+
+.redButton    { background-color: #fe5f57; }
+.yellowButton { background-color: #febc2e; }
+.greenButton  { background-color: #28c840; }
+
+.otherButtons {
+    flex-direction: column;
+    width: 100%;
+    height: 96.5%;
+}
+
+.otherButtonsPartOne,
+.otherButtonsPartTwo,
+.otherButtonsPartThree,
+.otherButtonsPartFour {
+    flex-direction: column;
+    width: 100%;
+}
+
+.otherButtonsPartOne   { height: 25%; }
+.otherButtonsPartThree { height: 42%; }
+.otherButtonsPartFour  { height: 16.5%; }
+
+.otherButtonsPartTwo {
+    height: 16.5%;
+
+    border-top: 0.5px solid var(--line);
+    border-bottom: 0.5px solid var(--line);
+    border-image: linear-gradient(to right,
+            transparent 15%,
+            var(--line) 15%,
+            var(--line) 85%,
+            transparent 85%) 100% 1;
+}
+
+/*--------------------------------- CONTACT SECTION ---------------------------------*/
+.contact {
+    flex-direction: column;
+    width: 30%;
+    height: 100%;
+    border: 0.5px solid var(--line);
+    border-left: none;
+    /* position: fixed; */
+}
+
+.contactPartOne {
+    width: 100%;
+    height: 6%;
+    cursor: move;
+}
+
+.contactPartOneSectionOne,
+.contactPartOneSectionTwo {
+    flex-direction: column;
+    width: 50%;
+    height: 100%;
+}
+
+.contactPartOneSectionOne { align-items: flex-start; }
+.contactPartOneSectionTwo { align-items: flex-end; }
+
+.chatsIcon {
+    margin: 12px;
+    color: var(--title);
+}
+
+.contactPartTwo {
+    width: 95%;
+    height: 4%;
+    margin: 4px;
+    border: 0.5px solid var(--line);
+    border-radius: 5px;
+}
+
+.searchIconPart {
+    width: 10%;
+    height: 100%;
+}
+
+.searchTypePart {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 90%;
+    height: 100%;
+
+    border-left: 0.5px solid var(--line);
+    border-image: linear-gradient(to bottom,
+            transparent 15%,
+            var(--line) 15%,
+            var(--line) 85%,
+            transparent 85%) 1;
+}
+
+.contactPartThree {
+    width: 100%;
+    height: 5%;
+}
+
+.allIconPart,
+.unreadIconPart,
+.favIconPart {
+    height: 100%;
+    margin: 3px;
+    background-color: var(--panel);
+    border: 0.5px solid var(--line);
+    border-radius: 100px;
+}
+
+.allIconPart    { width: 20%; background-color: var(--active-pill); }
+.unreadIconPart { width: 30%; }
+.favIconPart    { width: 40%; }
+
+.contactPartFour {
     flex-direction: column;
     justify-content: flex-start;
     width: 100%;
+    height: 85%;
+    overflow-y: scroll;
+}
+
+.whadupContact {
+    width: 100%;
+    height: 10%;
+    margin-top: 7px;
+}
+
+.whadupContact h3,
+.whadupContact p {
+    margin-left: 10px;
+}
+
+.picPart {
+    width: 20%;
+    height: 100%;
+}
+
+.picContactMessageTimePart {
+    flex-direction: column;
+    width: 80%;
+    height: 100%;
+}
+
+.contactAndLastTimePart {
+    width: 100%;
+    height: 35%;
+}
+
+.contactName {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 70%;
+    height: 100%;
+}
+
+.timeSent {
+    flex-direction: column;
+    align-items: flex-end;
+    width: 30%;
+    height: 100%;
+}
+
+.lastMessagePart {
+    width: 100%;
+    height: 35%;
+}
+
+.lastMessage {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    height: 100%;
+    padding-left: 10px;
+    padding-right: 15%;
+    overflow: hidden;
+}
+
+.lastMessage p {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/*--------------------------------- CHAT SECTION ---------------------------------*/
+.chats {
+    flex-direction: column;
+    width: 70%;
+    height: 100%;
+    border: 0.5px solid var(--line);
+    border-left: none;
+    border-radius: 0 10px 10px 0;
+}
+
+.chatPartOne {
+    width: 100%;
+    height: 7%;
+    background-color: var(--panel);
+}
+
+.chatPartOneContact {
+    align-items: flex-start;
+    width: 50%;
+    height: 100%;
+}
+
+.chatPartOneContact img {
+    width: 35px;
+    height: 35px;
+}
+
+.chatContactName {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 80%;
+    height: 100%;
+}
+
+.chatPartOneCall {
+    justify-content: flex-end;
+    width: 50%;
+    height: 100%;
+}
+
+.chatPartTwo {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
     height: 88%;
-    background-image: url(Images/whadupBackground.png);
+    background-color: var(--window);
+    background-image: url(Images/wallpapers/chat/default.png);
     background-size: cover;
     background-position: center;
     overflow-y: scroll;
 }
 
-.chatPartThree{
-    width: 100%;
-    height: 6%;
-    padding: 7px;
-    /* background-color: green; */
-}
-
-.chatPartThreeOne {
-    width: 6%;
-    height: 100%;
-    /* background-color: red; */
-}
-
-.addIcon {
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: #858888;
-    stroke-width: 1;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-    flex-shrink: 0;
-}
-
-.microphoneIcon {
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: #858888;
-    stroke-width: 1;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-    flex-shrink: 0;
-}
-
-.chatPartThreeTwo {
-    /* background-color: green; */
-
-    display: flex;
-    width: 88%;
-    height: 100%;
-    flex-direction: column;
-    align-items: flex-end;
-    background-color: #242626;
-
-    border: rgb(92, 86, 86);
-    border-style: solid;
-    border-right-width: 0.5px;
-    border-top-width: 0.5px;
-    border-left-width: 0.5px;
-    border-bottom-width: 0.5px;
-
-    border-radius: 200px;
-    /* padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 20px; */
-}
-
-.smileIcon {
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: #858888;
-    stroke-width: 1;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    margin: 12px;
-    flex-shrink: 0;
-}
-
-.chatPartThreeThree {
-    width: 6%;
-    height: 100%;
-    /* background-color: blue; */
-}
 .chatMessages {
-    display: flex;
     flex-direction: column;
     justify-content: flex-start;
     width: 100%;
 }
 
 .message {
-    width: 100%;
-    height: auto;
-    /* background-color: aqua; */
-    display: flex;
     flex-direction: column;
+    width: 100%;
     padding-top: 5px;
 }
+
+.mine {
+    align-items: flex-end;
+    padding-right: 5px;
+}
+
+.theirs {
+    align-items: flex-start;
+    padding-left: 5px;
+}
+
 .chatBubble {
-    width: auto;
-    height: auto;
     max-width: 60%;
     padding: 6px 9px;
     border-radius: 18px;
@@ -825,23 +434,8 @@ img {
     margin: 0;
 }
 
-.theirs {
-    align-items: flex-start;
-    padding-left: 5px;
-}
-
-.theirBubble {
-    background-color: #232626;
-}
-
-.mine {
-    align-items: flex-end;
-    padding-right: 5px;
-}
-
-.myBubble {
-    background-color: #154d38;
-}
+.myBubble    { background-color: var(--my-bubble); }
+.theirBubble { background-color: var(--panel); }
 
 .moviePoster {
     width: 100%;
@@ -857,6 +451,547 @@ img {
     object-fit: contain;
 }
 
-.hidden {
-    display: none;
+.chatPartThree {
+    width: 100%;
+    height: 6%;
+    padding: 7px;
+}
+
+.chatPartThreeOne,
+.chatPartThreeThree {
+    width: 6%;
+    height: 100%;
+}
+
+.chatPartThreeTwo {
+    flex-direction: column;
+    align-items: flex-end;
+    width: 88%;
+    height: 100%;
+    background-color: var(--panel);
+    border: 0.5px solid var(--line);
+    border-radius: 200px;
+}
+
+/*--------------------------------- SETTINGS PANEL ---------------------------------*/
+.settingsIcon,
+.restartIcon {
+    cursor: pointer;
+}
+
+.settingsPanel {
+    position: absolute;
+    top: 50px;
+    left: 270px;
+    width: 460px;
+    height: 600px;
+    flex-direction: column;
+    background-color: var(--window);
+    border: 0.5px solid var(--line);
+    border-radius: 16px;
+}
+
+.settingsHeader {
+    justify-content: flex-start;
+    width: 100%;
+    height: 10%;
+    padding: 12px;
+}
+
+.settingsHeader h3 {
+    margin-left: 12px;
+    color: var(--title);
+}
+
+.backIcon {
+    width: 36px;
+    height: 36px;
+    padding: 7px;
+    fill: none;
+    stroke: var(--title);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    border: 0.5px solid var(--line);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.settingsBody {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    height: 80%;
+    padding: 0 20px;
+}
+
+.settingsTitle {
+    margin: 20px 0 10px 0;
+    font-size: 14px;
+    color: var(--title);
+}
+
+.colourOptions {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+}
+
+.colourCircle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 0.5px solid var(--line);
+    cursor: pointer;
+    outline-style: none;
+    outline-color: white;
+}
+
+.wallpaperOption {
+    background-image: url(Images/wallpapers/chat/default.png);
+    background-size: cover;
+}
+
+.uploadOption {
+    background-color: var(--panel);
+}
+
+.uploadOption .addIcon {
+    margin: 0;
+}
+
+.settingsFooter {
+    justify-content: flex-end;
+    width: 100%;
+    height: 10%;
+    padding: 0 20px;
+    border-top: 0.5px solid var(--line);
+}
+
+.applyButton {
+    padding: 8px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background-color: #21a366;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+/* ===== LOGO WRAPPERS ===== */
+.logoWrapper,
+.settingsWrapper {
+    /* background-color: red; */
+    position: absolute;
+    padding: 60px;
+    left: 70px;
+    top: 10px;
+}
+
+.settingsWrapper {
+    top: 130px;
+}
+
+/* ===== LOGOS ===== */
+.appLogo,
+.settingsLogo {
+    width: 70px;
+    height: 70px;
+}
+
+.appLogo {
+    position: absolute;
+    user-select: none;
+}
+
+.settingsLogo {
+    position: absolute;
+    user-select: none;
+}
+
+.appLogo:hover,
+.settingsLogo:hover {
+    transform: scale(1.5);
+}
+
+/* ===== LABELS ===== */
+.logoLabel {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background-color: var(--panel);
+    color: var(--title);
+    padding: 10px 10px;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+.logoLabel::after {
+    content: "";
+    position: absolute;
+    bottom: 100%;                 /* on top of the bubble */
+    left: 50%;
+    transform: translateX(-70%);
+    border: 6px solid transparent;
+    border-bottom-color: var(--panel);  /* points UP */
+}
+
+.appLogo + .logoLabel,
+.settingsLogo + .logoLabel {
+    visibility: hidden;
+    opacity: 0;
+}
+
+.appLogo:hover + .logoLabel,
+.settingsLogo:hover + .logoLabel {
+    visibility: visible;
+    opacity: 1;
+}
+
+/*--------------------------------- SETTINGS MODAL ---------------------------------*/
+
+/* the dark layer that covers the WHOLE screen and blocks clicks */
+.settingsOverlay {
+    position: fixed;
+    inset: 0;                              /* top, right, bottom, left all 0 = full screen */
+    background-color: rgba(0, 0, 0, 0.5);  /* see-through black */
+    z-index: 1000;                         /* above everything, including the logos */
+}
+
+/* the box itself (your global div rule already centers it) */
+.settingsModal {
+    width: 460px;
+    max-height: 85vh;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 24px;
+    padding: 20px;
+    background-color: var(--window);
+    border: 0.5px solid var(--line);
+    border-radius: 24px;
+    overflow-y: auto;
+}
+
+/* title in the middle, X button in the top-left */
+.settingsModalHeader {
+    position: relative;
+    height: 44px;
+}
+
+.settingsModalHeader h3 {
+    color: var(--title);
+}
+
+.closeSettings {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 0.5px solid var(--line);
+    background-color: var(--panel);
+    color: var(--title);
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.settingsSearch {
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    background-color: var(--panel);
+    border-radius: 12px;
+}
+
+.settingsSearch p {
+    margin: 0;
+}
+
+.profileCard {
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 12px;
+    background-color: var(--panel);
+    border-radius: 14px;
+}
+
+.profileCard h3 {
+    font-size: 18px;
+    color: var(--title);
+}
+
+/* a rounded group of rows */
+.settingsGroup {
+    flex-direction: column;
+    align-items: stretch;
+    background-color: var(--panel);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.settingsRow {
+    justify-content: flex-start;
+    gap: 14px;
+    padding: 14px 16px;
+    border-bottom: 0.5px solid var(--line);
+    cursor: pointer;
+}
+
+.settingsRow:last-child {
+    border-bottom: none;
+}
+
+.settingsRow:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.settingsRow p {
+    flex: 1;          /* takes the leftover space, pushing › to the right */
+    margin: 0;
+    font-size: 14px;
+    color: var(--title);
+}
+
+.rowIcon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: var(--text);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.chevron {
+    font-size: 20px;
+    color: var(--text-dim);
+}
+
+/* the panel under the "Change wallpaper" row */
+.pageWallpaperPanel {
+    padding: 4px 16px 16px;
+}
+
+/* show each option's wallpaper inside its circle */
+.pageWallpaperOption {
+    background-size: cover;
+    background-position: center;
+}
+
+.pageUploadOption {
+    background-color: var(--window);
+}
+
+/* turn the › to point down when the panel is open */
+.changeWallpaperRow .chevron {
+    transition: transform 0.2s;
+}
+
+.changeWallpaperRow.open .chevron {
+    transform: rotate(90deg);
+}
+
+/*--------------------------------- PROJECTS ---------------------------------*/
+
+/* the little "tech used" tags */
+.techList {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+}
+
+.techChip {
+    padding: 4px 10px;
+    font-size: 12px;
+    color: var(--title);
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 100px;
+}
+
+/* link messages look like links */
+.linkBubble a {
+    text-decoration: none;
+}
+
+.linkBubble p {
+    color: #53bdeb;
+}
+
+.linkBubble a:hover p {
+    text-decoration: underline;
+}
+
+/*--------------------------------- RESPONSIVE (iPad + iPhone) ---------------------------------*/
+
+/* never let the old "Chat theme" panel stick out of the box */
+.settingsPanel {
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(460px, 90%);
+    height: min(600px, 90%);
+}
+
+/* the settings modal shrinks on small screens */
+.settingsModal {
+    width: min(460px, 92vw);
+}
+
+/* sidebar never gets too thin, message area takes the rest */
+.sidebar {
+    min-width: 48px;
+}
+
+.messageArea {
+    flex: 1;
+    min-width: 0;
+}
+
+/* touch screens have no hover: no grow effect, no tooltip */
+@media (hover: none) {
+    .appLogo:hover,
+    .settingsLogo:hover {
+        transform: none;
+    }
+
+    .logoLabel {
+        display: none;
+    }
+}
+
+/* ===== TABLETS (iPad and smaller laptops) ===== */
+@media (max-width: 1024px) {
+
+    /* logos become a small row in the top-left corner */
+    .logoWrapper,
+    .settingsWrapper {
+        padding: 0;
+        top: 12px;
+    }
+
+    .logoWrapper     { left: 16px; }
+    .settingsWrapper { left: 76px; }
+
+    .appLogo,
+    .settingsLogo {
+        width: 48px;
+        height: 48px;
+    }
+
+    /* the box sits under the logos and fits the screen */
+    .box {
+        top: 72px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 95vw;
+        height: calc(100dvh - 88px);
+    }
+}
+
+/* ===== PHONES (iPhone etc.) ===== */
+@media (max-width: 600px) {
+
+    .logoWrapper,
+    .settingsWrapper {
+        top: 10px;
+    }
+
+    .appLogo,
+    .settingsLogo {
+        width: 44px;
+        height: 44px;
+    }
+
+    .logoWrapper     { left: 12px; }
+    .settingsWrapper { left: 66px; }
+
+    /* box fills the screen under the logos */
+    .box {
+        top: 64px;
+        left: 0;
+        transform: none;
+        width: 100vw;
+        height: calc(100dvh - 64px);
+        border-radius: 12px 12px 0 0;
+    }
+
+    .sidebar {
+        width: 48px;
+        border-radius: 12px 0 0 0;
+    }
+
+    .messageIcon,
+    .phoneIcon,
+    .atIcon,
+    .archievedIcon,
+    .starIcon,
+    .galleryIcon,
+    .settingsIcon {
+        margin: 10px 12px;
+    }
+
+    /* contacts on top, chat underneath (instead of side by side) */
+    .messageArea {
+        flex-direction: column;
+        border-radius: 0 12px 0 0;
+    }
+
+    .contact {
+        width: 100%;
+        height: 40%;
+        border-left: 0.5px solid var(--line);
+    }
+
+    .chats {
+        width: 100%;
+        height: 60%;
+        border-radius: 0;
+    }
+
+    /* fixed heights so nothing gets squished */
+    .contactPartOne   { height: 44px; flex-shrink: 0; }
+    .contactPartTwo   { height: 34px; flex-shrink: 0; }
+    .contactPartThree { height: 34px; flex-shrink: 0; }
+
+    .contactPartFour {
+        flex: 1;
+        height: auto;
+        min-height: 0;
+    }
+
+    .whadupContact {
+        height: 60px;
+        flex-shrink: 0;
+    }
+
+    .chatPartOne   { height: 50px; flex-shrink: 0; }
+    .chatPartThree { height: 48px; flex-shrink: 0; }
+
+    .chatPartTwo {
+        flex: 1;
+        height: auto;
+        min-height: 0;
+    }
+
+    .chatBubble {
+        max-width: 85%;
+    }
+
+    .moviePoster {
+        height: 200px;
+    }
+}
+
+.project-thumb.logo {
+  background: #fff;
+  border-radius: 50%;
+  object-fit: contain;
+  padding: 1px
 }

@@ -9,982 +9,996 @@
 </head>
 
 <body>
-    <div>
-        <div class="box">
-            <div class="sidebar">
-                <div class="colouredButtons">
-                    <div class="redButton"></div>
-                    <div class="yellowButton"></div>
-                    <div class="greenButton"></div>
-                </div>
-                <div class="otherButtons">
-                    <div class="otherButtonsPartOne">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="messageIcon">
-                            <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
-                        </svg>
+    <div class="logoWrapper">
+        <img class="appLogo" src="Images/whatsapp2.png" alt="appLogo">
+        <span class="logoLabel">The app</span>
+    </div>
 
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="phoneIcon">
-                            <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>
-                        </svg>
+    <div class="settingsWrapper">
+        <img class="settingsLogo" src="Images/settingsLogo2.png" alt="settingsLogo">
+        <span class="logoLabel">Settings</span>
+    </div>
 
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="atIcon">
-                            <circle cx="12" cy="12" r="4"/>
-                            <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/>
-                        </svg>
-                    </div>
+    <div class="box draggable">
 
-                    <div class="otherButtonsPartTwo">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="archievedIcon">
-                            <rect width="20" height="5" x="2" y="3" rx="1"/>
-                            <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/>
-                            <path d="M10 12h4"/>
-                        </svg>
-
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="starIcon">
-                            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>
-                        </svg>
-                    </div>
-
-                    <div class="otherButtonsPartThree">
-                        <!-- empty -->
-                    </div>
-
-                    <div class="otherButtonsPartFour">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="galleryIcon">
-                            <path d="M7 2h10"/><path d="M5 6h14"/>
-                            <rect width="18" height="12" x="3" y="10" rx="2"/>
-                        </svg>
-
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="settingsIcon">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12a7.5 7.5 0 0 0 15 0m-15 0a7.5 7.5 0 1 1 15 0m-15 0H3m16.5 0H21m-1.5 0H12m-8.457 3.077 1.41-.513m14.095-5.13 1.41-.513M5.106 17.785l1.15-.964m11.49-9.642 1.149-.964M7.501 19.795l.75-1.3m7.5-12.99.75-1.3m-6.063 16.658.26-1.477m2.605-14.772.26-1.477m0 17.726-.26-1.477M10.698 4.614l-.26-1.477M16.5 19.794l-.75-1.299M7.5 4.205 12 12m6.894 5.785-1.149-.964M6.256 7.178l-1.15-.964m15.352 8.864-1.41-.513M4.954 9.435l-1.41-.514M12.002 12l-3.75 6.495" />
-                        </svg>
-                    </div>
-
-                </div>
+        <div class="sidebar">
+            <div class="colouredButtons">
+                <div class="redButton"></div>
+                <div class="yellowButton"></div>
+                <div class="greenButton"></div>
             </div>
 
-            <div class="messageArea">
-                <div class="contact">
-                    <div class="contactPartOne">
-                        <div class="contactPartOneSectionOne">
-                            <h3 class="noSelect chatsIcon">Chats</h3>
-                        </div>
-                        
-                        <div class="contactPartOneSectionTwo">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="restartIcon">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
-                            </svg>
-                        </div>
-                    </div>
-
-                    <div class="contactPartTwo">
-                        <div class="searchIconPart">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="searchIcon">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
-                            </svg>
-                        </div>
-
-                        <div class="searchTypePart">
-                            <p>Ask Me or Something</p>
-                        </div>
-
-                    </div>
-
-                    <div class="contactPartThree">
-                        <div class="allIconPart">
-                            <h3>All</h3>
-                        </div>
-
-                        <div class="unreadIconPart">
-                            <h3>Unread</h3>
-                        </div>
-
-                        <div class="favIconPart">
-                            <h3>Favourites</h3>
-                        </div>
-                    </div>
-
-                    <div class="contactPartFour">
-                        <div class="whadupContact" data-contact="henry" data-name="Henry Cavill" data-image="Images/henryCavill.png">
-                            <div class="picPart">
-                                <img src="Images/henryCavill.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Henry Cavill</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>2:23 pm</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>yo what's happening?! any plans for today?</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-
-                        <div class="whadupContact" data-contact="welcome" data-name="Welcome" data-image="Images/bluey.png">
-                            <div class="picPart">
-                                <img src="Images/bluey.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Welcome</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>1:06 pm</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>Heyyyy!!! Welcome to my website hihi xD</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-
-                        <div class="whadupContact" data-contact="me" data-name="About me" data-image="Images/me.png">
-                            <div class="picPart">
-                                <img src="Images/me.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>About me</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>1:05 pm</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>So I am usually introvert, but I think I can be extrovert among the very introvert ppl hehe</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-
-                        <div class="whadupContact" data-contact="favsongs" data-name="Fav Songs" data-image="Images/seven.png">
-                            <div class="picPart">
-                                <img src="Images/seven.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Fav songs</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>1:03 pm</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>Here are my fav songs!</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-
-                        <div class="whadupContact" data-contact="favmovs" data-name="Fav Movies" data-image="Images/eleven.png">
-                            <div class="picPart">
-                                <img src="Images/eleven.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Fav Movies</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>11:24 am</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>My Fav Movies xD</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-
-                        <div class="whadupContact" data-contact="funfact" data-name="funFact" data-image="Images/funFact.png">
-                            <div class="picPart">
-                                <img src="Images/funFact.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Fun Fact</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>10:00 am</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>The fact that is not so fun that I know is that</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-
-                        <div class="whadupContact" data-contact="intern" data-name="Intern" data-image="Images/telkomsel.png">
-                            <div class="picPart">
-                                <img src="Images/telkomsel.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Intern</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>yesterday</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>I am really anxious about</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-
-                        <div class="whadupContact" data-contact="intern2" data-name="Intern2" data-image="Images/google.png">
-                            <div class="picPart">
-                                <img src="Images/google.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Intern2</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>yesterday</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>The internship huhu</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-                        <div class="whadupContact" data-contact="intern3" data-name="Intern3" data-image="Images/amazon.png">
-                            <div class="picPart">
-                                <img src="Images/amazon.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Intern3</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>sunday</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>That's why I am here</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-                        <div class="whadupContact" data-contact="intern4" data-name="Intern4" data-image="Images/anything.png">
-                            <div class="picPart">
-                                <img src="Images/anything.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Intern4</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>saturday</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>To make projects for portfolios</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-                        <div class="whadupContact" data-contact="intern5" data-name="Intern5" data-image="Images/sad.png">
-                            <div class="picPart">
-                                <img src="Images/sad.png" alt="Henry Cavill">
-                            </div>
-
-                            <div class="picContactMessageTimePart">
-                                <div class="emptyConstactMessageTimePart"></div>
-
-                                <div class="contactAndLastTimePart">
-                                    <div class="contactName">
-                                        <h3>Intern5</h3>
-                                    </div>
-                                    
-                                    <div class="timeSent">
-                                        <p>saturday</p>
-                                    </div>
-                                </div>
-
-                                <div class="lastMessagePart">
-                                    <div class="lastMessage">
-                                        <p>Wish me Luck :'(</p>
-                                    </div>
-                                </div>
-
-                                <div class="emptyConstactMessageTimePart"></div>
-                            </div>
-
-                            
-                        </div>
-
-                        
-
-
-                        <!-- <div class="whadupContact"></div>
-                        <div class="whadupContact"></div>
-                        <div class="whadupContact"></div>
-                        <div class="whadupContact"></div>
-                        <div class="whadupContact"></div>
-                        <div class="whadupContact"></div>
-                        <div class="whadupContact"></div>
-                        <div class="whadupContact"></div>
-                        <div class="whadupContact"></div> -->
-                    </div>
+            <div class="otherButtons">
+                <div class="otherButtonsPartOne">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="messageIcon">
+                        <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="phoneIcon">
+                        <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="atIcon">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8" />
+                    </svg>
                 </div>
-                <div class="chats">
-                    <!-- here rn!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
-                    <div class="chatPartOne">
-                        <div class="chatPartOneContact">
-                            <div class="picPart">
-                                <img src="Images/henryCavill.png" alt="Henry Cavill">
-                            </div>
-                            <div class="chatContactName">
-                                <h3>Henry Cavill</h3>
-                            </div>
-                        </div>
 
-                        <div class="chatPartOneCall">
-
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="videoCallIcon">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
-                            </svg>
-
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="phoneIcon">
-                                <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>
-                            </svg>
-
-                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="searchIcon">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
-                            </svg>
-
-                        </div>
-                    </div>
-
-                    <div class="chatPartTwo">
-                    <!-- testing the scrolling when the chat part two is overflowed with the messages -->
-                        <div class="chatMessages hidden" data-chat="henry">
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>hey Henri, what's up?</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>nm henry, hbu?</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>nm man, just chilling atm</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>hey i actually wanna ask u abt smth, hey i actually wanna ask u abt smth,
-                                        hey i actually wanna ask u abt smth, hey i actually wanna ask u abt smth,
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>what is it? what is it? what is it? what is it? what is it? what is it? what is it?
-                                        what is it?what is it?what is it? what is it? what is it? what is it? what is it? what is it?
-                                        what is it? what is it? what is it? what is it?
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>never mind</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>never mind</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>never mind</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>never mind</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>okay boss</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>okay boss</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>okay boss</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>okay boss</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>okay boss</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>okieee</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>okieee</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>okieee</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>okieee</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="welcome">
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>hellowww</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>so here is my website hehe</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>so i am inspired by whatsapp as you can see</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>i use my first mac background as a background for this website because i just bought this mac and i just wanna
-                                        make myself think that my decision for buying mac was good (i feel like i'm wasting money, so i try to convince myself it was worth it lol)
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>and i think it also aligns with the day and night theme since i use this application day and night hehe</p>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div class="chatMessages hidden" data-chat="me">
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>my name?</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>henrikus, you can call me henri (with the i not y) for short</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>what major do i take?</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>software engineering (3rd year)</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>age?</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>20</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>do i have any hobbies?</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>well singing maybe, even tho i can't sing</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>and i love listening to music</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>my github account:</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <a href="https://github.com/henrikusmaja" target="_blank">
-                                        <img class="githubPic" src="https://avatars.githubusercontent.com/u/132982270?v=4">
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <p>above is my github account</p>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div class="chatMessages hidden" data-chat="favsongs">
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>fav songss????</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5QvditjxADt1HMKPgaMjJm?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <iframe data-testid="embed-iframe" 
-                                    style="border-radius:12px" 
-                                    src="https://open.spotify.com/embed/track/1SvET7grrtsHT0CkyJjJcZ?utm_source=generator" 
-                                    width="100%" 
-                                    height="152" 
-                                    frameBorder="0" 
-                                    allowfullscreen="" 
-                                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
-                                    loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <iframe data-testid="embed-iframe" 
-                                    style="border-radius:12px" 
-                                    src="https://open.spotify.com/embed/track/3csEg4Vv1mIBjC6yqdhGif?utm_source=generator" 
-                                    width="100%" 
-                                    height="152" 
-                                    frameBorder="0" 
-                                    allowfullscreen="" 
-                                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
-                                    loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0wzCQjc8JRa39ej1TFkAFt?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7JgNAnCjJvL8hBR1kmCOFF?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0Tem3UhyVIYeKDUcSN0E3j?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2TjdnqlpwOjhijHCwHCP2d?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3hUxzQpSfdDqwM3ZTFQY0K?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1Eb90nmqTrxylKFhcUzW8P?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0Uyh7UINyHXHjZGFZst8Bc?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>and many more!!!</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="favmovs">
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>fav moviesssss????</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>Black Swan</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <a href="https://www.imdb.com/title/tt0947798/" target="_blank">
-                                        <img class="moviePoster" src="https://m.media-amazon.com/images/M/MV5BNzY2NzI4OTE5MF5BMl5BanBnXkFtZTcwMjMyNDY4Mw@@._V1_FMjpg_UX1000_.jpg" width="100%">
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>White Chicks</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <a href="https://www.imdb.com/title/tt0381707/" target="_blank">
-                                        <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcBoKc5jZ8S80ktSAcV-qQKhfNs612DHdf8wgeAHfrhvKESdxb1yx1FrtFJcWBr-BOhdEhLw&s=10" width="100%">
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>Fracture</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <a href="https://www.imdb.com/title/tt0488120/" target="_blank">
-                                        <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_dg4UU1jW-GK0RB6sRnjGKiF5gU0GlwHPJNV4OoTYJvlgdd_aefhK7CgaBbCDoRyDat56WQ&s=10" width="100%">
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>God's Crooked Lines</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <a href="https://www.imdb.com/title/tt0488120/" target="_blank">
-                                        <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnsG2j5IxExfQPhQDUUAl-JFGtn-ff6x2fBvW3hMnoccWyG3pDOJmtxqzdk3D-7eMos2XpFw&s=10" width="100%">
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>Mean Girls</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                    <a href="https://www.imdb.com/title/tt0377092/" target="_blank">
-                                        <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3JBzmhPa3xx8ixOGd1stD_V2Kq2BWoHbhg1kfqplhQtthtePiLbViqvNBtnKNkOpH6LWlYA&s=10" width="100%">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="funfact">
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>fun facts about me????</p>
-                                </div>
-                            </div>
-
-                            <div class="message theirs">
-                                <div class="chatBubble theirBubble">
-                                    <p>hmmmmm......</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>1. If I like a song, I can play it all day nonstop until I get bored</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>2. I once took a German Language course, but now I forget almost all words in german</p>
-                                </div>
-                            </div>
-
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>3. I used to be able to eat really really really spicy food, but now my stomach screams when I even eat mildly spicy food</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="intern">
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>I am really anxious about</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="intern2">
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>The internship huhu</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="intern3">
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>That's why I am here</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="intern4">
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>To make projects for portfolios</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="chatMessages hidden" data-chat="intern5">
-                            <div class="message mine">
-                                <div class="chatBubble myBubble">
-                                   <p>Wish me Luck :'(</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                    </div>
-
-                    <div class="chatPartThree">
-                        <div class="chatPartThreeOne">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="addIcon">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                            </svg>
-                        </div>
-
-                        <div class="chatPartThreeTwo">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="smileIcon">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Z" />
-                            </svg>
-                        </div>
-
-                        <div class="chatPartThreeThree">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="microphoneIcon">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3Z" />
-                            </svg>
-                        </div>
-                    </div>
-
-                    
-
-                    <!-- <div class="chatHenry hidden">
-                        <h1>HELLO GUYS</h1>
-                    </div> -->
+                <div class="otherButtonsPartTwo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="archievedIcon">
+                        <rect width="20" height="5" x="2" y="3" rx="1" />
+                        <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" />
+                        <path d="M10 12h4" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="starIcon">
+                        <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+                    </svg>
+                </div>
+
+                <div class="otherButtonsPartThree"></div>
+
+                <div class="otherButtonsPartFour">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="galleryIcon">
+                        <path d="M7 2h10" />
+                        <path d="M5 6h14" />
+                        <rect width="18" height="12" x="3" y="10" rx="2" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="settingsIcon">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12a7.5 7.5 0 0 0 15 0m-15 0a7.5 7.5 0 1 1 15 0m-15 0H3m16.5 0H21m-1.5 0H12m-8.457 3.077 1.41-.513m14.095-5.13 1.41-.513M5.106 17.785l1.15-.964m11.49-9.642 1.149-.964M7.501 19.795l.75-1.3m7.5-12.99.75-1.3m-6.063 16.658.26-1.477m2.605-14.772.26-1.477m0 17.726-.26-1.477M10.698 4.614l-.26-1.477M16.5 19.794l-.75-1.299M7.5 4.205 12 12m6.894 5.785-1.149-.964M6.256 7.178l-1.15-.964m15.352 8.864-1.41-.513M4.954 9.435l-1.41-.514M12.002 12l-3.75 6.495" />
+                    </svg>
                 </div>
             </div>
         </div>
+
+        <div class="messageArea">
+
+            <div class="contact">
+                <div class="contactPartOne">
+                    <div class="contactPartOneSectionOne">
+                        <h3 class="noSelect chatsIcon">Chats</h3>
+                    </div>
+
+                    <div class="contactPartOneSectionTwo">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="restartIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="contactPartTwo">
+                    <div class="searchIconPart">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="searchIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                        </svg>
+                    </div>
+
+                    <div class="searchTypePart">
+                        <p>Ask Me or Something</p>
+                    </div>
+                </div>
+
+                <div class="contactPartThree">
+                    <div class="allIconPart">
+                        <h3>All</h3>
+                    </div>
+
+                    <div class="unreadIconPart">
+                        <h3>Unread</h3>
+                    </div>
+
+                    <div class="favIconPart">
+                        <h3>Favourites</h3>
+                    </div>
+                </div>
+
+                <div class="contactPartFour">
+                    <!-- <div class="whadupContact" data-contact="henry" data-name="Henry Cavill" data-image="Images/henryCavill.png">
+                        <div class="picPart">
+                            <img src="Images/henryCavill.png" alt="Henry Cavill">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Henry Cavill</h3></div>
+                                <div class="timeSent"><p>2:23 pm</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="whadupContact" data-contact="welcome" data-name="Welcome" data-image="Images/bluey.png">
+                        <div class="picPart">
+                            <img src="Images/bluey.png" alt="Welcome">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Welcome</h3></div>
+                                <div class="timeSent"><p>1:06 pm</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="me" data-name="About me" data-image="Images/me.png">
+                        <div class="picPart">
+                            <img src="Images/me.png" alt="About me">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>About me</h3></div>
+                                <div class="timeSent"><p>1:05 pm</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="favsongs" data-name="Fav Songs" data-image="Images/seven.png">
+                        <div class="picPart">
+                            <img src="Images/seven.png" alt="Fav songs">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Fav songs</h3></div>
+                                <div class="timeSent"><p>1:03 pm</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="favmovs" data-name="Fav Movies" data-image="Images/eleven.png">
+                        <div class="picPart">
+                            <img src="Images/eleven.png" alt="Fav movies">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Fav Movies</h3></div>
+                                <div class="timeSent"><p>11:24 am</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="funfact" data-name="Fun Fact" data-image="Images/funFact.png">
+                        <div class="picPart">
+                            <img src="Images/funFact.png" alt="Fun fact">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Fun Fact</h3></div>
+                                <div class="timeSent"><p>10:00 am</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- <div class="whadupContact" data-contact="intern" data-name="Intern" data-image="Images/telkomsel.png">
+                        <div class="picPart">
+                            <img src="Images/telkomsel.png" alt="Telkomsel">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Intern</h3></div>
+                                <div class="timeSent"><p>yesterday</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="intern2" data-name="Intern2" data-image="Images/google.png">
+                        <div class="picPart">
+                            <img src="Images/google.png" alt="Google">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Intern2</h3></div>
+                                <div class="timeSent"><p>yesterday</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="intern3" data-name="Intern3" data-image="Images/amazon.png">
+                        <div class="picPart">
+                            <img src="Images/amazon.png" alt="Amazon">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Intern3</h3></div>
+                                <div class="timeSent"><p>sunday</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="intern4" data-name="Intern4" data-image="Images/anything.png">
+                        <div class="picPart">
+                            <img src="Images/anything.png" alt="Anything">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Intern4</h3></div>
+                                <div class="timeSent"><p>saturday</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="intern5" data-name="Intern5" data-image="Images/sad.png">
+                        <div class="picPart">
+                            <img src="Images/sad.png" alt="Sad face">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Intern5</h3></div>
+                                <div class="timeSent"><p>saturday</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="whadupContact" data-contact="drawmeleon" data-name="Drawmeleon" data-image="Images/drawmeleon.png">
+                        <div class="picPart">
+                            <img src="Images/drawmeleon.png" alt="Drawmeleon">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Drawmeleon</h3></div>
+                                <div class="timeSent"><p>today</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="cookeddev" data-name="CookedDev" data-image="Images/cookeddev.png">
+                        <div class="picPart">
+                            <img src="Images/cookeddev.png" alt="CookedDev">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>CookedDev</h3></div>
+                                <div class="timeSent"><p>today</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="toohak" data-name="Toohak" data-image="Images/toohak.png">
+                        <div class="picPart">
+                            <img src="Images/toohak.png" alt="Toohak">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>Toohak</h3></div>
+                                <div class="timeSent"><p>today</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whadupContact" data-contact="thissite" data-name="This website" data-image="Images/whatsapp2.png">
+                        <div class="picPart">
+                            <img class="project-thumb logo" src="Images/whatsapp2.png" alt="This website">
+                        </div>
+                        <div class="picContactMessageTimePart">
+                            <div class="contactAndLastTimePart">
+                                <div class="contactName"><h3>This website</h3></div>
+                                <div class="timeSent"><p>today</p></div>
+                            </div>
+                            <div class="lastMessagePart">
+                                <div class="lastMessage"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chats">
+
+                <div class="chatPartOne">
+                    <div class="chatPartOneContact">
+                        <div class="picPart">
+                            <img src="Images/bluey.png" alt="">
+                        </div>
+                        <div class="chatContactName">
+                            <h3>Welcome</h3>
+                        </div>
+                    </div>
+
+                    <div class="chatPartOneCall">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="videoCallIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
+                        </svg>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="phoneIcon">
+                            <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+                        </svg>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="searchIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="chatPartTwo">
+
+                    <!-- <div class="chatMessages hidden" data-chat="henry">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>hey Henri, what's up?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>nm henry, hbu?</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>nm man, just chilling atm</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>hey i actually wanna ask u abt smth, hey i actually wanna ask u abt smth, hey i actually wanna ask u abt smth, hey i actually wanna ask u abt smth,</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what is it? what is it? what is it? what is it? what is it? what is it? what is it? what is it?what is it?what is it? what is it? what is it? what is it? what is it? what is it? what is it? what is it? what is it? what is it?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>never mind</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>never mind</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>never mind</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>never mind</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>okay boss</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>okay boss</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>okay boss</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>okay boss</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>okay boss</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>okieee</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>okieee</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>okieee</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>okieee</p></div>
+                        </div>
+                    </div> -->
+
+                    <div class="chatMessages hidden" data-chat="welcome">
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>hellowww</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>so here is my website hehe</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>so i am inspired by whatsapp as you can see</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>i use my first mac background as a background for this website because i just bought this mac and i just wanna make myself think that my decision for buying mac was good (i feel like i'm wasting money, so i try to convince myself it was worth it lol)</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>okay but what can this website actually do?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>click any contact on the left to open their chat, just like whatsapp</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>you can drag this whole chat window around, just hold the top bar and move it wherever you want</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>the logo and the settings icon on the desktop can be dragged too</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>the yellow button minimises the window and the red one closes it. click the logo to bring it back (if you closed it, it goes back to this welcome chat)</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>click the settings icon on the desktop to change the page wallpaper, pick one of mine or upload your own picture</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>and in the chat settings you can change the bubble colour and the chat wallpaper, or upload your own pic too</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>don't worry, it saves your choices, so they're still there next time you open the website</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>have fun exploring hehe</p></div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="me">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>my name?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>henrikus, you can call me henri (with the i not y) for short</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what major do i take?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>software engineering (3rd year)</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>age?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>20</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>do i have any hobbies?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>well singing maybe, even tho i can't sing</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>and i love listening to music</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>my github account:</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <a href="https://github.com/henrikusmaja" target="_blank">
+                                    <img class="githubPic" src="https://avatars.githubusercontent.com/u/132982270?v=4" alt="My GitHub profile">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>above is my github account</p></div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="favsongs">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>fav songss????</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/5QvditjxADt1HMKPgaMjJm" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1SvET7grrtsHT0CkyJjJcZ" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3csEg4Vv1mIBjC6yqdhGif" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0wzCQjc8JRa39ej1TFkAFt" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7JgNAnCjJvL8hBR1kmCOFF" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0Tem3UhyVIYeKDUcSN0E3j" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2TjdnqlpwOjhijHCwHCP2d" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3hUxzQpSfdDqwM3ZTFQY0K" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1Eb90nmqTrxylKFhcUzW8P" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0Uyh7UINyHXHjZGFZst8Bc" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>and many more!!!</p></div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="favmovs">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>fav moviesssss????</p></div>
+                        </div>
+
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>Black Swan</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <a href="https://www.imdb.com/title/tt0947798/" target="_blank">
+                                    <img class="moviePoster" src="https://m.media-amazon.com/images/M/MV5BNzY2NzI4OTE5MF5BMl5BanBnXkFtZTcwMjMyNDY4Mw@@._V1_FMjpg_UX1000_.jpg" alt="Black Swan poster">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>White Chicks</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <a href="https://www.imdb.com/title/tt0381707/" target="_blank">
+                                    <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcBoKc5jZ8S80ktSAcV-qQKhfNs612DHdf8wgeAHfrhvKESdxb1yx1FrtFJcWBr-BOhdEhLw&s=10" alt="White Chicks poster">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>Fracture</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <a href="https://www.imdb.com/title/tt0488120/" target="_blank">
+                                    <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_dg4UU1jW-GK0RB6sRnjGKiF5gU0GlwHPJNV4OoTYJvlgdd_aefhK7CgaBbCDoRyDat56WQ&s=10" alt="Fracture poster">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>God's Crooked Lines</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <a href="https://www.imdb.com/title/tt13229894/" target="_blank">
+                                    <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnsG2j5IxExfQPhQDUUAl-JFGtn-ff6x2fBvW3hMnoccWyG3pDOJmtxqzdk3D-7eMos2XpFw&s=10" alt="God's Crooked Lines poster">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>Mean Girls</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <a href="https://www.imdb.com/title/tt0377092/" target="_blank">
+                                    <img class="moviePoster" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3JBzmhPa3xx8ixOGd1stD_V2Kq2BWoHbhg1kfqplhQtthtePiLbViqvNBtnKNkOpH6LWlYA&s=10" alt="Mean Girls poster">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="funfact">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>fun facts about me????</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>hmmmmm......</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>1. If I like a song, I can play it all day nonstop until I get bored</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>2. I once took a German Language course, but now I forget almost all words in german</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>3. I used to be able to eat really really really spicy food, but now my stomach screams when I even eat mildly spicy food</p></div>
+                        </div>
+                    </div>
+
+                    <!-- <div class="chatMessages hidden" data-chat="intern">
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>I am really anxious about</p></div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="intern2">
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>The internship huhu</p></div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="intern3">
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>That's why I am here</p></div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="intern4">
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>To make projects for portfolios</p></div>
+                        </div>
+                    </div>
+
+                    <div class="chatMessages hidden" data-chat="intern5">
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>Wish me Luck :'(</p></div>
+                        </div>
+                    </div> -->
+
+                    <!-- ===== DRAWMELEON ===== -->
+                    <div class="chatMessages hidden" data-chat="drawmeleon">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what's Drawmeleon?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>a real-time multiplayer drawing game (still in progress!), kinda like Skribbl.io mixed with Chameleon</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>everyone gets a secret prompt and draws clues, except one hidden "imposter" who doesn't know the prompt and has to blend in 👀</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>how does it work?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>the game moves through 8 phases: lobby → drawing → voting → final guess → reveal → scoring, and it handles turn order and keeps the imposter secret</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>everything syncs live with Socket.io, so you see other people's strokes as they draw. every event (making rooms, drawing, voting, guessing) is fully typed</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what did you use?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <div class="techList">
+                                    <span class="techChip">TypeScript</span>
+                                    <span class="techChip">Next.js</span>
+                                    <span class="techChip">React</span>
+                                    <span class="techChip">Socket.io</span>
+                                    <span class="techChip">Tailwind CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>building it with the DevSoc UNSW training program</p></div>
+                        </div>
+                        <!-- if it's public, put the link here as the LAST message:
+                        <div class="message mine">
+                            <div class="chatBubble myBubble linkBubble">
+                                <a href="https://github.com/henrikusmaja/REPO-NAME" target="_blank"><p>🔗 see it on GitHub</p></a>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+
+                    <!-- ===== COOKEDDEV ===== -->
+                    <div class="chatMessages hidden" data-chat="cookeddev">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what's CookedDev?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>an online shop backend I built with a team of 5</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what did you work on?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>🛒 orders: adding items, cancelling, confirming, all stored in PostgreSQL</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>💎 memberships: tiered discounts (percentage or fixed), limits per order, and free shipping for members</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>🎟️ coupons: applied by hand or automatically, some only for members, with usage limits. I also decided which wins when a coupon and a membership discount clash</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>🧪 I set up the whole testing setup (Jest + TypeScript) from scratch, and the team used it for every feature after</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what did you use?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <div class="techList">
+                                    <span class="techChip">TypeScript</span>
+                                    <span class="techChip">Node.js</span>
+                                    <span class="techChip">Express</span>
+                                    <span class="techChip">PostgreSQL</span>
+                                    <span class="techChip">React</span>
+                                    <span class="techChip">JWT / OAuth2</span>
+                                    <span class="techChip">Jest</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== TOOHAK ===== -->
+                    <div class="chatMessages hidden" data-chat="toohak">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what's Toohak?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>a Kahoot-style quiz game backend, made with a team of 4</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>admins make quizzes and run live games, players join and answer</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what did you build?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>🎮 a game session with 7 states, and rules for which state can go to which, so a game can't skip steps</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>🏆 scoring that ranks players by correct answers AND how fast they answered</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>📝 creating, editing, and deleting quiz questions, working across two versions of the API so old stuff didn't break</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>🧪 20+ test suites with Jest</p></div>
+                        </div>
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>what did you use?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <div class="techList">
+                                    <span class="techChip">TypeScript</span>
+                                    <span class="techChip">Node.js</span>
+                                    <span class="techChip">Express</span>
+                                    <span class="techChip">Jest</span>
+                                    <span class="techChip">Swagger / OpenAPI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== THIS WEBSITE ===== -->
+                    <div class="chatMessages hidden" data-chat="thissite">
+                        <div class="message theirs">
+                            <div class="chatBubble theirBubble"><p>wait, what about this website?</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>yep, you're using it right now 😄 it's my portfolio, built to look like a messaging app</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble"><p>no frameworks, just plain HTML, CSS, and JavaScript. drag the window, minimise it, change the chat theme and wallpaper, and it remembers your choices</p></div>
+                        </div>
+                        <div class="message mine">
+                            <div class="chatBubble myBubble">
+                                <div class="techList">
+                                    <span class="techChip">HTML</span>
+                                    <span class="techChip">CSS</span>
+                                    <span class="techChip">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chatPartThree">
+                    <div class="chatPartThreeOne">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="addIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+                    </div>
+
+                    <div class="chatPartThreeTwo">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="smileIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Z" />
+                        </svg>
+                    </div>
+
+                    <div class="chatPartThreeThree">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="microphoneIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3Z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="settingsPanel hidden">
+            <div class="settingsHeader">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="backIcon">
+                    <path d="m15 18-6-6 6-6" />
+                </svg>
+                <h3>Chat theme</h3>
+            </div>
+
+            <div class="settingsBody">
+                <h4 class="settingsTitle">Chat bubble</h4>
+                <div class="colourOptions">
+                    <div class="colourCircle bubbleOption" data-colour="#154d38"></div>
+                    <div class="colourCircle bubbleOption" data-colour="#1f4e8c"></div>
+                    <div class="colourCircle bubbleOption" data-colour="#2a6f8f"></div>
+                    <div class="colourCircle bubbleOption" data-colour="#5b3a8c"></div>
+                    <div class="colourCircle bubbleOption" data-colour="#8c3a6b"></div>
+                    <div class="colourCircle bubbleOption" data-colour="#8f3b2f"></div>
+                    <div class="colourCircle bubbleOption" data-colour="#8c5a1f"></div>
+                    <div class="colourCircle bubbleOption" data-colour="#4a4d4f"></div>
+                </div>
+
+                <h4 class="settingsTitle">Wallpaper</h4>
+                <div class="colourOptions">
+                    <div class="colourCircle wallpaperOption" data-colour="#1a1a1a"></div>
+                    <div class="colourCircle wallpaperOption" data-colour="#0b141a"></div>
+                    <div class="colourCircle wallpaperOption" data-colour="#1d2a35"></div>
+                    <div class="colourCircle wallpaperOption" data-colour="#1f2e24"></div>
+                    <div class="colourCircle wallpaperOption" data-colour="#2b2238"></div>
+                    <div class="colourCircle wallpaperOption" data-colour="#3a2430"></div>
+                    <div class="colourCircle wallpaperOption" data-colour="#33281c"></div>
+                    <div class="colourCircle wallpaperOption" data-colour="#2e2e2e"></div>
+                    <div class="colourCircle uploadOption">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="addIcon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+                    </div>
+                </div>
+                <input type="file" accept="image/*" class="uploadInput hidden">
+            </div>
+
+            <div class="settingsFooter">
+                <button class="applyButton">Apply</button>
+            </div>
+        </div>
     </div>
+
+    <!-- SETTINGS MODAL -->
+<div class="settingsOverlay hidden">
+    <div class="settingsModal">
+
+        <div class="settingsModalHeader">
+            <button class="closeSettings">✕</button>
+            <h3>Settings</h3>
+        </div>
+
+        <div class="settingsSearch">
+            <svg viewBox="0 0 24 24" class="rowIcon">
+                <path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+            </svg>
+            <p>Search</p>
+        </div>
+
+        <div class="profileCard">
+            <img src="Images/me.png" alt="Profile">
+            <h3>Henrikus</h3>
+        </div>
+
+        <div class="settingsGroup">
+            <div class="settingsRow">
+                <svg viewBox="0 0 24 24" class="rowIcon">
+                    <path d="M12 21s-7-4.5-9.5-9A5 5 0 0 1 12 6a5 5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z" />
+                </svg>
+                <p>Favourites</p>
+                <span class="chevron">›</span>
+            </div>
+            <div class="settingsRow">
+                <svg viewBox="0 0 24 24" class="rowIcon">
+                    <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+                </svg>
+                <p>Starred</p>
+                <span class="chevron">›</span>
+            </div>
+        </div>
+
+        <div class="settingsGroup">
+            <div class="settingsRow">
+                <svg viewBox="0 0 24 24" class="rowIcon">
+                    <path d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+                </svg>
+                <p>Chat history</p>
+                <span class="chevron">›</span>
+            </div>
+        </div>
+
+        <div class="settingsGroup">
+            <div class="settingsRow">
+                <svg viewBox="0 0 24 24" class="rowIcon">
+                    <rect x="5" y="11" width="14" height="10" rx="2" />
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+                <p>Privacy</p>
+                <span class="chevron">›</span>
+            </div>
+            <div class="settingsRow">
+                <svg viewBox="0 0 24 24" class="rowIcon">
+                    <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+                </svg>
+                <p>Chats</p>
+                <span class="chevron">›</span>
+            </div>
+        </div>
+
+        <div class="settingsGroup">
+            <div class="settingsRow changeWallpaperRow">
+                <svg viewBox="0 0 24 24" class="rowIcon">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 16 5-5 4 4 3-3 6 6" />
+                </svg>
+                <p>Change wallpaper</p>
+                <span class="chevron">›</span>
+            </div>
+
+            <!-- the options, hidden until the row is clicked -->
+            <div class="pageWallpaperPanel hidden">
+                <div class="colourOptions">
+                    <div class="colourCircle pageWallpaperOption" data-wallpaper="url('Images/macBackground.jpg')"></div>
+                    <div class="colourCircle pageWallpaperOption" data-wallpaper="url('Images/wallpapers/page/wallpaper1.png')"></div>
+                    <div class="colourCircle pageWallpaperOption" data-wallpaper="url('Images/wallpapers/page/wallpaper2.png')"></div>
+                    <div class="colourCircle pageWallpaperOption" data-wallpaper="url('Images/wallpapers/page/wallpaper3.png')"></div>
+                    <div class="colourCircle pageWallpaperOption" data-wallpaper="url('Images/wallpapers/page/wallpaper4.png')"></div>
+
+                    <!-- upload your own -->
+                    <div class="colourCircle pageUploadOption">
+                        <svg viewBox="0 0 24 24" class="rowIcon">
+                            <path d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+                    </div>
+                </div>
+                <input type="file" accept="image/*" class="pageUploadInput hidden">
+            </div>
+        </div>
+
+    </div>
+</div>
+
     <script src="script.js"></script>
 </body>
 
