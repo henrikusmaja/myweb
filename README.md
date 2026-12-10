@@ -2,7 +2,7 @@
 
 a whatsapp-inspired website where all the contacts are just… me hehe
 
-👉 **[open it here](https://henrikusmaja.github.io/webProjectMaybe/)**
+👉 **[open it here](https://henrikusmaja.github.io/myweb/)**
 
 ## what you can do
 - click a contact to open the chat
